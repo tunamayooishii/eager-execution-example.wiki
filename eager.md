@@ -1,0 +1,1 @@
+https://github.com/hellocybernetics/TensorFlow2.0_Eager_Execution_Tutorials
